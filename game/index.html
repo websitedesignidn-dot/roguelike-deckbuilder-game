@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Reliquary — a roguelike deckbuilder</title>
+<meta name="description" content="Climb a branching map of rooms, fight turn-based card battles against foes who telegraph their next move, draft your deck, and slay the Kiln Warden.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%232b1d3a'/%3E%3Cpath d='M50 12 Q78 44 66 68 Q58 86 50 86 Q42 86 34 68 Q22 44 50 12Z' fill='%23f2991f'/%3E%3C/svg%3E">
+<style>
+  html, body { margin: 0; padding: 0; background: #120b18; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  canvas { width: min(100vw, calc(100vh * 16 / 9)); aspect-ratio: 16 / 9; display: block; cursor: pointer; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Emberfall Reliquary game canvas"></canvas>
+<p class="sr" id="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
